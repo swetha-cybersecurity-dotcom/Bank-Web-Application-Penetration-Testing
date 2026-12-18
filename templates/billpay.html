@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block body %}
+<div class="card"><h2>Bill Payments</h2>
+{% if msg %}<div class="msg">{{ msg }}</div>{% endif %}
+<form method="post"><select name="biller"><option>Electricity</option><option>Telephone</option>
+<option>Utility</option><option>Loan Repayment ePay</option></select>
+<input name="amount" placeholder="Amount"><button class="btn">Pay</button></form></div>
+{% endblock %}
+

@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block body %}
+<div class="card"><h2>Personal Profile</h2>
+<table>
+<tr><td>Username</td><td>{{ u['username'] }}</td></tr>
+<tr><td>Name</td><td>{{ u['name'] }}</td></tr>
+<tr><td>Account No</td><td>{{ u['account_no'] }}</td></tr>
+<tr><td>Role</td><td>{{ u['role'] }}</td></tr>
+<tr><td>Balance</td><td>Rs.{{ u['balance'] }}</td></tr></table></div>
+{% endblock %}

@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block body %}
+<div class="card"><h2>Fund Transfer</h2>
+{% if msg %}<div class="msg">{{ msg }}</div>{% endif %}
+<form method="post"><select name="type"><option>NEFT</option><option>RTGS</option><option>IMPS</option></select>
+<input name="to" placeholder="Beneficiary Account No (e.g. RB1000002)">
+<input name="amount" placeholder="Amount"><button class="btn">Transfer</button></form></div>
+{% endblock %}
+

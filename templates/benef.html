@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% block body %}
+<div class="card"><h2>Beneficiaries</h2>
+{% if msg %}<div class="msg">{{ msg }}</div>{% endif %}
+<form method="post"><input name="name" placeholder="Nickname">
+<input name="acct" placeholder="Account No">
+<button class="btn" name="add" value="1">Add Beneficiary</button></form>
+<form method="post"><input name="q" placeholder="Search beneficiary">
+<button class="btn">Search</button></form>
+{% if res %}<h3>Search results</h3><table><tr><th>Nickname</th><th>Account</th></tr>
+{% for r in res %}<tr><td>{{ r['name']|safe }}</td><td>{{ r['account_no'] }}</td></tr>{% endfor %}</table>{% endif %}
+<table><tr><th>Nickname</th><th>Account</th></tr>
+{% for r in rows %}<tr><td>{{ r['name']|safe }}</td><td>{{ r['account_no'] }}</td></tr>{% endfor %}</table></div>
+{% endblock %}
+

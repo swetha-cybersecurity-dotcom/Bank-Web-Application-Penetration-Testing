@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% block body %}
+<div class="card"><h2>Cheque Book Request</h2>
+<form method="post" action="/cheque"><select name="leaves">
+<option>25 leaves</option><option>50 leaves</option><option>100 leaves</option></select>
+<button class="btn">Request</button></form>
+<p>Also: <a href="/upload">Upload KYC document</a></p>
+<h3>Download Statement (Export)</h3>
+<form method="post" action="/export"><select name="format">
+<option>csv</option><option>pdf</option><option>txt</option></select>
+<button class="btn">Export</button></form></div>
+{% endblock %}

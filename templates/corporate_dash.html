@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block body %}
+<div class="card"><h2>Corporate Dashboard - Payroll / Bulk Transfers</h2>
+<table><tr><th>User</th><th>Name</th><th>Account</th><th>Balance</th></tr>
+{% for r in rows %}<tr><td>{{ r['username'] }}</td><td>{{ r['name'] }}</td>
+<td>{{ r['account_no'] }}</td><td>Rs.{{ r['balance'] }}</td></tr>{% endfor %}</table></div>
+{% endblock %}
+

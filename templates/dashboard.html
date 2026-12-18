@@ -1,0 +1,17 @@
+{% extends "base.html" %}{% block body %}
+<div class="card"><h2>Welcome, {{ u['name'] }}</h2>
+<p>Account No: <b>{{ u['account_no'] }}</b></p></div>
+<div class="grid">
+<a class="tile" href="/balance">Balance Enquiry</a>
+<a class="tile" href="/transactions?account_id={{ u['account_no'] }}">Mini Statement</a>
+<a class="tile" href="/transfer">Fund Transfer</a>
+<a class="tile" href="/beneficiaries">Beneficiaries</a>
+<a class="tile" href="/billpay">Bill Payments</a>
+<a class="tile" href="/chequeform">Cheque Book</a>
+<a class="tile" href="/cards">Cards</a>
+<a class="tile" href="/loans">Loans &amp; Chat</a>
+<a class="tile" href="/rewards">Rewards</a>
+<a class="tile" href="/qr">QR Scan</a>
+<a class="tile" href="/profile">My Profile</a>
+<a class="tile" href="/deposits">Deposits</a></div>
+{% endblock %}

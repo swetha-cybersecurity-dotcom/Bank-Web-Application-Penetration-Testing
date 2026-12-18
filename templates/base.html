@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8">
+<title>Rebecca Bank - Online Banking</title>
+<link rel="stylesheet" href="/static/style.css"></head><body>
+<div class="navbar"><span class="brand">Rebecca Bank</span>
+<a href="/">Home</a><a href="/login">Login</a><a href="/register">New User</a>
+<a href="/corporate">Corporate</a><a href="/care">Customer Care</a>
+<a href="/howdoi">How Do I</a><a href="/rewards">Rewards</a><a href="/loans">Loans</a>
+{% if session.user %}<a href="/dashboard">Dashboard</a><a href="/logout">Logout</a>{% endif %}
+</div>
+{% block body %}{% endblock %}
+<footer>2026 Rebecca Bank Demo - Vulnerable by design for security training. Never use real credentials.</footer>
+</body></html>

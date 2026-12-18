@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block body %}
+<div class="card"><h2>Loan Enquiry &amp; Live Chat</h2>
+<p><b>Offers:</b> Home Loan 8.5% | Car Loan 9.2% | Personal Loan 11%</p>
+<div id="chatbox" class="msg">Loading chat...</div>
+<form onsubmit="fetch('/chat',{method:'POST',body:new FormData(this)}).then(r=>r.text()).then(h=>{document.getElementById('chatbox').innerHTML=h});return false;">
+<input name="msg" placeholder="Ask about a loan..."><button class="btn">Send</button></form>
+<!-- API key for chat service: RB_API_KEY=live_9f8e7d6c5b4a --></div>
+{% endblock %}

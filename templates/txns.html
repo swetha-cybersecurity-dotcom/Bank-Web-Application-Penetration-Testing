@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block body %}
+<div class="card"><h2>Mini Statement - {{ acct }}</h2>
+<table><tr><th>From</th><th>To</th><th>Amount</th><th>Time</th></tr>
+{% for r in rows %}<tr><td>{{ r['sender'] }}</td><td>{{ r['receiver'] }}</td>
+<td>Rs.{{ r['amount'] }}</td><td>{{ r['ts'] }}</td></tr>{% endfor %}</table></div>
+{% endblock %}

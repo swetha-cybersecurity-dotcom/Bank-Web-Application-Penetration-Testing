@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block body %}
+<div class="card"><h2>How Do I - Help</h2>
+<form method="get"><input name="q" placeholder="Search help topics">
+<button class="btn">Search</button></form>
+<p>Results for: <b>{{ q|safe }}</b></p>
+<ul><li>Transfer funds - /transfer</li><li>Add beneficiary - /beneficiaries</li>
+<li>Block card - /cards</li><li>Cheque book - /chequeform</li></ul></div>
+{% endblock %}

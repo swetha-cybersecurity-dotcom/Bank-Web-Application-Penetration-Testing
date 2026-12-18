@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block body %}
+<div class="card"><h2>Upload KYC Document</h2>
+{% if msg %}<div class="msg">{{ msg }}</div>{% endif %}
+<form method="post" enctype="multipart/form-data"><input type="file" name="file">
+<input name="path" placeholder="Subfolder (optional)">
+<button class="btn">Upload</button></form></div>
+{% endblock %}

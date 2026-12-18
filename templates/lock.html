@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block body %}
+<div class="card"><h2>Lock &amp; Unlock User</h2>
+{% if msg %}<div class="msg">{{ msg }}</div>{% endif %}
+<form method="post"><input name="username" placeholder="Username">
+<select name="action"><option>lock</option><option>unlock</option></select>
+<button class="btn">Submit</button></form></div>
+{% endblock %}
+

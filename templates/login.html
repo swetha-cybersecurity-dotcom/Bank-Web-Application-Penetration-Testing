@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block body %}
+<div class="card"><h2>Internet Banking Login</h2>
+{% if err %}<div class="err">{{ err }}</div>{% endif %}
+<form method="post"><input name="username" placeholder="Username">
+<input type="password" name="password" placeholder="Password">
+<button class="btn">Login</button></form>
+<p><a href="/register">New user? Register</a> | <a href="/lock">Lock &amp; Unlock</a></p></div>
+{% endblock %}

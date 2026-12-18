@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block body %}
+<div class="card"><h2>Rebecca Cards</h2>
+<table><tr><th>Card No</th><th>Status</th></tr>
+{% for r in rows %}<tr><td>{{ r['card_no'] }} (ID {{ r['id'] }})</td>
+<td>{{ 'BLOCKED' if r['blocked'] else 'Active' }}</td></tr>{% endfor %}</table>
+<h3>Block ATM Card</h3>
+<form method="post"><input name="card_id" placeholder="Card ID (any)">
+<button class="btn">Block Card</button></form></div>
+{% endblock %}
+

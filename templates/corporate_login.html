@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block body %}
+<div class="card"><h2>Corporate Banking Login</h2>
+{% if msg %}<div class="err">{{ msg }}</div>{% endif %}
+<form method="post"><input name="username" placeholder="Corporate ID / Username">
+<input type="password" name="password" placeholder="Password">
+<input type="hidden" name="role" value="corporate">
+<button class="btn">Corporate Login</button></form>
+<p><a href="/howdoi">Corporate How Do I</a> | <a href="/care">Corporate Customer Care</a></p></div>
+{% endblock %}
+
