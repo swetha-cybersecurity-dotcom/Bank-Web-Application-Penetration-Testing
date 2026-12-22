@@ -5,7 +5,11 @@ import sqlite3, hashlib, time, datetime, subprocess, os
 
 app = Flask(__name__)
 app.secret_key = "rebecca-static-secret-2026"          # [VULN] hardcoded secret
-DB = "/opt/rebecca-bank/users.db"
+
+# Keep the SQLite database beside this app.py file, regardless of
+# the directory from which Flask is started.
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DB = os.path.join(BASE_DIR, "users.db")
 
 def db():
     c = sqlite3.connect(DB); c.row_factory = sqlite3.Row; return c
